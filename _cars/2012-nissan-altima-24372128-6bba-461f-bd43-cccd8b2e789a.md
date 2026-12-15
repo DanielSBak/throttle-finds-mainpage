@@ -12,9 +12,9 @@ drive: "FWD"
 exterior_color: "Black"
 interior_color: "White"
 title_status: "Salvage Title"
-sold: false
+sold: true
 main_image: "images/uploads/b824f0fe-6753-4c3a-bdcf-9d7546d3a006.jpg"
-publication_id: "6748db9bdbe153a6ae05a1b10b0a4422a8e6fca1"
+publication_id: "8a77b1b56ee4ad6ca39ace75aa039909dac374fa"
 gallery:
   - "images/uploads/7881e6b3-68cb-470c-af6e-eb6b69792c29.jpg"
   - "images/uploads/862e726f-cc82-4ec9-85f1-482e5caf612c.jpg"
