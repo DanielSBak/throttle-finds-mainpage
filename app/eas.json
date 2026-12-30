@@ -9,7 +9,7 @@
     },
     "production": {
       "autoIncrement": true,
-      "ios": { "image": "latest" }
+      "ios": { "image": "sdk-54" }
     }
   },
   "submit": {
